@@ -1,0 +1,4 @@
+# SkipList Tic-Tac-Toe Game
+# Python 3.7+
+# Standard library only - no external dependencies required
+# tkinter comes bundled with Python
