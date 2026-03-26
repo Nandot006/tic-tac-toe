@@ -170,4 +170,4 @@ This project is provided as-is for educational purposes.
 
 ## Author
 
-Created for DSA coursework (23CSE203)
+Created for DSA coursework (23CSE201)
